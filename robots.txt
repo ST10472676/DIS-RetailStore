@@ -1,0 +1,5 @@
+# robots.txt for DIS Retail Store
+User-agent: *
+Allow: /
+
+Sitemap: https://ST10472676.github.io/DISRetailStore/sitemap.xml
